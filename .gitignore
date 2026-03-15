@@ -1,0 +1,24 @@
+# 대용량 모델 파일 (GitHub 100MB 제한)
+*.safetensors
+*.bin
+*.pt
+*.pth
+main/best_model/model.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.env
+
+# Excel 출력 (선택)
+# 추천번호_5게임.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 기타
+.DS_Store
+*.log
